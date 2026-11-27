@@ -1,6 +1,6 @@
 cask "maui-sherpa" do
-  version "0.19.1"
-  sha256 "5f756ae50c76ede3f84a2f4a29208a0d00e9eb28024e8227276477c7ce10b208"
+  version "0.20.0"
+  sha256 "f7a87d46ff07182debb5eb1448c77dfce59da1c929dddca9a33ba9c360c634ee"
 
   url "https://github.com/Redth/MAUI.Sherpa/releases/download/v#{version}/MAUI-Sherpa.macos.zip"
   name "MAUI Sherpa"
